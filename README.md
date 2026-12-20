@@ -132,8 +132,8 @@ Ao enviar alterações ao GitHub ou criar um pull request, o workflow **Build C+
 
 ## Autor
 
-[Seu nome]
-[Sua universidade e grupo]
+Diovanda Helder Francisco
+Студент ТулГУ, группа 220441
 
-GitHub: [seu-usuario](https://github.com/seu-usuario)
-E-mail: seu-email@exemplo.com
+GitHub: diovandafrancisco694-tech
+E-mail: diovandafrancisco694@gmail.com
